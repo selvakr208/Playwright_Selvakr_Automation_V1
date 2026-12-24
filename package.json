@@ -1,0 +1,21 @@
+{
+  "name": "learnplaywright_bonder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "po-selva-cmd-firefox": "npx playwright test --project=firefox test_with_page_objects.spec.ts --ui",
+    "po-selva-cmd-chromium": "npx playwright test --project=chromium userFacingLocators.spec.ts --ui",
+    "po-selva-cmd-all": "npm run po-selva-cmd-chromium && npm run po-selva-cmd-firefox",
+    "po-selva-cmd-chromium:qa": "cross-env TEST_ENV=qa npx playwright test --project=chromium userFacingLocators.spec.ts --ui"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10"
+  }
+}
